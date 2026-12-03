@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}" />
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <p class="kicker">Eurométropole de Strasbourg · Service Expérimentation Innovation</p>
+    <h1><a class="wordmark" href="{{ '/' | relative_url }}">Veille bibliothèques <span class="dot">&amp;</span> médiathèques</a></h1>
+    <div class="meta">
+      <span class="pill">📅 Mise à jour régulière</span>
+      <span class="pill">⏱️ 5 à 10 minutes de lecture</span>
+      <span class="pill">🆓 Accès libre</span>
+    </div>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <p class="wordmark">Veille bibliothèques <span class="dot">&amp;</span> médiathèques</p>
+    <p><b>Comment lire cette veille :</b> chaque information est sourcée et datée ; les synthèses de sources étrangères sont traduites en français ; les outils présentés sont évalués (difficulté, temps de prise en main, coût). Les rubriques sont identiques à chaque édition et aucune information n'est redite d'une édition sur l'autre.</p>
+    <p>Service Expérimentation Innovation · Eurométropole de Strasbourg · <a href="{{ '/' | relative_url }}">Toutes les éditions</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

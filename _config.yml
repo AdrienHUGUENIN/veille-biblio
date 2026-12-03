@@ -1,0 +1,6 @@
+title: "Veille bibliothèques et médiathèques"
+description: "Veille professionnelle hebdomadaire des bibliothèques et médiathèques de l'Eurométropole de Strasbourg. Chaque lundi : actualités, IA et numérique, outils évalués, agenda."
+baseurl: "/veille-biblio"   # remplacer si le dépôt s'appelle autrement
+url: "https://<organisation>.github.io"
+timezone: Europe/Paris
+markdown: kramdown
